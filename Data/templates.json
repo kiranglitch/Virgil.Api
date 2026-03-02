@@ -1,0 +1,204 @@
+[
+  {
+    "id": "TPL_001",
+    "name": "Title Only",
+    "description": "A single bold statement. Use for opening slides or section dividers where one idea dominates.",
+    "tone": "bold, impactful",
+    "minTextboxes": 1,
+    "maxTextboxes": 1,
+    "supportsImage": false,
+    "supportsTable": false,
+    "category": "title",
+    "thumbnailColor": "#1a1a2e",
+    "slots": [
+      { "id": "header", "name": "Header", "type": "text", "required": true, "maxChars": 80 }
+    ]
+  },
+  {
+    "id": "TPL_002",
+    "name": "Title + Subtitle",
+    "description": "Two-part layout for section introductions. A primary statement with a brief supporting subtitle.",
+    "tone": "professional, structured",
+    "minTextboxes": 1,
+    "maxTextboxes": 2,
+    "supportsImage": false,
+    "supportsTable": false,
+    "category": "title",
+    "thumbnailColor": "#16213e",
+    "slots": [
+      { "id": "header",   "name": "Header",   "type": "text", "required": true,  "maxChars": 80  },
+      { "id": "subtitle", "name": "Subtitle", "type": "text", "required": false, "maxChars": 150 }
+    ]
+  },
+  {
+    "id": "TPL_003",
+    "name": "Title + Body",
+    "description": "Standard content layout. A heading with a body of explanatory text, bullets, or a short paragraph.",
+    "tone": "informational, professional",
+    "minTextboxes": 2,
+    "maxTextboxes": 3,
+    "supportsImage": false,
+    "supportsTable": false,
+    "category": "content",
+    "thumbnailColor": "#0f3460",
+    "slots": [
+      { "id": "header", "name": "Header", "type": "text", "required": true, "maxChars": 80  },
+      { "id": "body",   "name": "Body",   "type": "text", "required": true, "maxChars": 600 }
+    ]
+  },
+  {
+    "id": "TPL_004",
+    "name": "Two Column",
+    "description": "Side-by-side layout for comparisons, before/after, or two parallel ideas of equal weight.",
+    "tone": "balanced, comparative",
+    "minTextboxes": 2,
+    "maxTextboxes": 4,
+    "supportsImage": false,
+    "supportsTable": false,
+    "category": "comparison",
+    "thumbnailColor": "#533483",
+    "slots": [
+      { "id": "header",        "name": "Header",       "type": "text", "required": true, "maxChars": 80  },
+      { "id": "content_left",  "name": "Left Column",  "type": "text", "required": true, "maxChars": 350 },
+      { "id": "content_right", "name": "Right Column", "type": "text", "required": true, "maxChars": 350 }
+    ]
+  },
+  {
+    "id": "TPL_005",
+    "name": "Title + Body + Image",
+    "description": "Content with a supporting visual. Best for analytical slides where a diagram or photo reinforces the message.",
+    "tone": "professional, visual",
+    "minTextboxes": 2,
+    "maxTextboxes": 3,
+    "supportsImage": true,
+    "supportsTable": false,
+    "category": "content-visual",
+    "thumbnailColor": "#2c698d",
+    "slots": [
+      { "id": "header", "name": "Header", "type": "text",  "required": true,  "maxChars": 80  },
+      { "id": "body",   "name": "Body",   "type": "text",  "required": true,  "maxChars": 450 },
+      { "id": "image",  "name": "Image",  "type": "image", "required": false, "maxChars": 0   }
+    ]
+  },
+  {
+    "id": "TPL_006",
+    "name": "Three Points",
+    "description": "Three parallel ideas, steps, or features arranged side by side. Ideal for how-it-works or key benefits slides.",
+    "tone": "structured, instructional",
+    "minTextboxes": 3,
+    "maxTextboxes": 5,
+    "supportsImage": false,
+    "supportsTable": false,
+    "category": "content",
+    "thumbnailColor": "#e94560",
+    "slots": [
+      { "id": "header", "name": "Header",  "type": "text", "required": true, "maxChars": 80  },
+      { "id": "point1", "name": "Point 1", "type": "text", "required": true, "maxChars": 200 },
+      { "id": "point2", "name": "Point 2", "type": "text", "required": true, "maxChars": 200 },
+      { "id": "point3", "name": "Point 3", "type": "text", "required": true, "maxChars": 200 }
+    ]
+  },
+  {
+    "id": "TPL_007",
+    "name": "Data & Insight",
+    "description": "Optimized for slides with a key metric or KPI as the hero. The stat is large, the insight is the context.",
+    "tone": "data-driven, executive",
+    "minTextboxes": 2,
+    "maxTextboxes": 4,
+    "supportsImage": false,
+    "supportsTable": true,
+    "category": "data",
+    "thumbnailColor": "#0d7377",
+    "slots": [
+      { "id": "header",  "name": "Header",        "type": "text", "required": true,  "maxChars": 80  },
+      { "id": "stat",    "name": "Key Statistic",  "type": "text", "required": true,  "maxChars": 50  },
+      { "id": "insight", "name": "Insight",        "type": "text", "required": false, "maxChars": 300 }
+    ]
+  },
+  {
+    "id": "TPL_008",
+    "name": "Quote",
+    "description": "High-emphasis layout for a testimonial or powerful statement. One quote is the entire focal point.",
+    "tone": "emotional, persuasive",
+    "minTextboxes": 1,
+    "maxTextboxes": 2,
+    "supportsImage": false,
+    "supportsTable": false,
+    "category": "quote",
+    "thumbnailColor": "#3d405b",
+    "slots": [
+      { "id": "quote",       "name": "Quote",       "type": "text", "required": true,  "maxChars": 250 },
+      { "id": "attribution", "name": "Attribution", "type": "text", "required": false, "maxChars": 100 }
+    ]
+  },
+  {
+    "id": "TPL_009",
+    "name": "Image + Caption",
+    "description": "Visual-first layout. The image dominates, text is minimal. For product showcases or photo-led slides.",
+    "tone": "visual, clean",
+    "minTextboxes": 0,
+    "maxTextboxes": 2,
+    "supportsImage": true,
+    "supportsTable": false,
+    "category": "visual",
+    "thumbnailColor": "#264653",
+    "slots": [
+      { "id": "image",   "name": "Image",   "type": "image", "required": true,  "maxChars": 0   },
+      { "id": "caption", "name": "Caption", "type": "text",  "required": false, "maxChars": 150 }
+    ]
+  },
+  {
+    "id": "TPL_010",
+    "name": "Agenda",
+    "description": "Structured list for agendas, outlines, or step-by-step plans. Multiple items of similar importance.",
+    "tone": "organized, professional",
+    "minTextboxes": 3,
+    "maxTextboxes": 6,
+    "supportsImage": false,
+    "supportsTable": false,
+    "category": "list",
+    "thumbnailColor": "#2a9d8f",
+    "slots": [
+      { "id": "header", "name": "Header", "type": "text", "required": true,  "maxChars": 80  },
+      { "id": "item1",  "name": "Item 1", "type": "text", "required": true,  "maxChars": 120 },
+      { "id": "item2",  "name": "Item 2", "type": "text", "required": true,  "maxChars": 120 },
+      { "id": "item3",  "name": "Item 3", "type": "text", "required": false, "maxChars": 120 },
+      { "id": "item4",  "name": "Item 4", "type": "text", "required": false, "maxChars": 120 },
+      { "id": "item5",  "name": "Item 5", "type": "text", "required": false, "maxChars": 120 }
+    ]
+  },
+  {
+    "id": "TPL_011",
+    "name": "Problem + Solution",
+    "description": "Two-part narrative for problem-solution storytelling. Top half: the challenge. Bottom half: the fix.",
+    "tone": "narrative, consultative",
+    "minTextboxes": 2,
+    "maxTextboxes": 4,
+    "supportsImage": false,
+    "supportsTable": false,
+    "category": "narrative",
+    "thumbnailColor": "#6b2737",
+    "slots": [
+      { "id": "header",   "name": "Header",   "type": "text", "required": true, "maxChars": 80  },
+      { "id": "problem",  "name": "Problem",  "type": "text", "required": true, "maxChars": 300 },
+      { "id": "solution", "name": "Solution", "type": "text", "required": true, "maxChars": 300 }
+    ]
+  },
+  {
+    "id": "TPL_012",
+    "name": "Full Image Overlay",
+    "description": "Dramatic full-bleed image with text overlay. For opening slides, section dividers, or atmosphere-first storytelling.",
+    "tone": "dramatic, high-impact",
+    "minTextboxes": 1,
+    "maxTextboxes": 2,
+    "supportsImage": true,
+    "supportsTable": false,
+    "category": "visual",
+    "thumbnailColor": "#1b1b2f",
+    "slots": [
+      { "id": "background", "name": "Background Image", "type": "image", "required": true,  "maxChars": 0   },
+      { "id": "overlay",    "name": "Overlay Text",     "type": "text",  "required": true,  "maxChars": 100 },
+      { "id": "subtext",    "name": "Subtext",          "type": "text",  "required": false, "maxChars": 120 }
+    ]
+  }
+]
